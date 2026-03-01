@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика HTTP-запросов</title>
+    <!-- Подключаем готовые стили, чтобы не писать свои -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+
+    <div class="container mx-auto p-6 max-w-4xl">
+        <h1 class="text-3xl font-bold mb-2 text-center">Практика с HTTP-запросами</h1>
+        <!-- ФИО -->
+        <p class="text-center text-gray-600 dark:text-gray-400 mb-6">Студентка: Попова Аксиния Павловна</p>
+
+        <!-- Блок с кнопками -->
+        <div class="flex flex-wrap gap-3 justify-center mb-8">
+            <button id="getAllPostsBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg shadow transition">Все посты</button>
+            <button id="getPost5Btn" class="bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg shadow transition">Пост №5</button>
+            <button id="createPostBtn" class="bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 px-4 rounded-lg shadow transition">Создать пост (POST)</button>
+            <!-- Кнопка для PATCH, тоже добавим для демонстрации -->
+            <button id="updatePost5Btn" class="bg-yellow-600 hover:bg-yellow-700 text-white font-medium py-2 px-4 rounded-lg shadow transition">Обновить пост №5 (PATCH)</button>
+        </div>
+
+        <!-- Это место, куда JavaScript будет выводить результат -->
+        <div id="result" class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 border border-gray-200 dark:border-gray-700">
+            <!-- Здесь будет результат. Пока просто сообщение -->
+            <p class="text-center text-gray-500">Нажми на любую кнопку, чтобы увидеть результат.</p>
+        </div>
+    </div>
+
+    <!-- Подключаем наш файл со скриптами. Делаем это в самом конце, чтобы страница сначала загрузилась, а потом выполнялся скрипт -->
+    <script src="script.js"></script>
+</body>
+</html>
